@@ -1,2 +1,2 @@
 # ai-eng-foundations
-this is the merged line
+This repo is a practice repository to practice GitHub.
